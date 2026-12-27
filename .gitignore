@@ -1,0 +1,12 @@
+# Public project page. Keep local builds, source and release assets out of Git.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/assets/
+/assets/*
+!/assets/cover.png
+!/assets/mouse.png
+!/assets/power.png
+!/assets/connections.png
+!/assets/logo.png
